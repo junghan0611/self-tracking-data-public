@@ -2,8 +2,8 @@
 
 > "AI랑 쓰려고 만든 데이터가 아니라, 살려고 기록한 데이터"
 
-**상태**: 🟢 PUBLIC - 철학과 방법론 공유  
-**업데이트**: 2025-10-15  
+**상태**: 🟢 PUBLIC - 철학과 방법론 공유
+**업데이트**: 2025-10-15
 **작성자**: Junghan Kim (junghanacs)
 
 ---
@@ -23,12 +23,12 @@
 
 ### Big Tech의 데이터 vs 나의 데이터
 
-| | Big Tech | 나의 접근 |
-|---|----------|-----------|
-| **목적** | AI 학습, 상업적 가치 | 내 삶의 이해 |
-| **특징** | 표준화, 익명화, 대량 | 개인화, 고유성, 진정성 |
+|          | Big Tech                       | 나의 접근                  |
+|----------|--------------------------------|----------------------------|
+| **목적** | AI 학습, 상업적 가치           | 내 삶의 이해               |
+| **특징** | 표준화, 익명화, 대량           | 개인화, 고유성, 진정성     |
 | **주체** | "당신은 데이터 포인트 중 하나" | "나는 나다, 통계가 아니다" |
-| **통제** | 그들이 소유 | 내가 완전 통제 |
+| **통제** | 그들이 소유                    | 내가 완전 통제             |
 
 ### "살려고 기록한 데이터"의 의미
 
@@ -74,8 +74,8 @@ Human (새로운 통찰)
 ├─ atimelogger (시간 추적, 5년)
 ├─ Samsung Health (생체 데이터, 11년)
 ├─ diary.org (CLOCK 엔트리, 18,954줄)
-├─ journal/ (일일 노트, 696일)
-└─ Zotero (읽기 기록, 156k+ lines)
+├─ journal/ (일일 노트, 5년)
+└─ Zotero (링크/서지정보, 156k+ lines)
 
     ↓ Memacs Modules (변환)
 
@@ -94,8 +94,8 @@ Human (새로운 통찰)
 
 ## 📊 실제 데이터 구모 (Private 저장소에)
 
-**기간**: 2019-2025 (약 5-6년)  
-**용량**: 950MB  
+**기간**: 2019-2025 (약 5-6년)
+**용량**: 950MB
 **파일**: 97,000+ 개
 
 ### atimelogger (시간 추적)
@@ -245,16 +245,16 @@ AI가_제공:
 
 **-config 생태계** (8개):
 
-| Layer | Project | 역할 |
-|-------|---------|------|
-| 6 | [meta-config](https://github.com/junghanacs/meta-config) | 계층적 에이전트 조율 |
-| 5a | [memex-kb](https://github.com/junghan0611/memex-kb) | 범용 마이그레이션 |
-| 5b | [memacs-config](https://github.com/junghan0611/memacs-config) | 시간 기반 통합 |
-| 4 | [claude-config](https://github.com/junghanacs/claude-config) | AI 메모리 (Private) |
-| 3 | [zotero-config](https://github.com/junghan0611/zotero-config) | 서지 관리 |
-| 2 | [doomemacs-config](https://github.com/junghan0611/doomemacs-config) | Emacs 환경 |
-| 2 | [emacs-fulllab-config](https://github.com/junghan0611/emacs-fulllab-config) | 실험 환경 |
-| 1 | [nixos-config](https://github.com/junghan0611/nixos-config) | OS 환경 |
+| Layer | Project                                                                     | 역할                 |
+|-------|-----------------------------------------------------------------------------|----------------------|
+| 6     | [meta-config](https://github.com/junghanacs/meta-config)                    | 계층적 에이전트 조율 |
+| 5a    | [memex-kb](https://github.com/junghan0611/memex-kb)                         | 범용 마이그레이션    |
+| 5b    | [memacs-config](https://github.com/junghan0611/memacs-config)               | 시간 기반 통합       |
+| 4     | [claude-config](https://github.com/junghanacs/claude-config)                | AI 메모리 (Private)  |
+| 3     | [zotero-config](https://github.com/junghan0611/zotero-config)               | 서지 관리            |
+| 2     | [doomemacs-config](https://github.com/junghan0611/doomemacs-config)         | Emacs 환경           |
+| 2     | [emacs-fulllab-config](https://github.com/junghan0611/emacs-fulllab-config) | 실험 환경            |
+| 1     | [nixos-config](https://github.com/junghan0611/nixos-config)                 | OS 환경              |
 
 **외부 참조**:
 - [Memacs](https://github.com/novoid/Memacs) by Karl Voit - Original project
@@ -264,7 +264,7 @@ AI가_제공:
 
 ## 🔒 프라이버시 노트
 
-**이 저장소**: 철학 + 방법론 (Public)  
+**이 저장소**: 철학 + 방법론 (Public)
 **실제 데이터**: [Private 저장소] - 접근 불가
 
 ---
@@ -273,26 +273,26 @@ AI가_제공:
 
 이 문서를 보는 당신에게:
 
-> "당신도 기록하세요.  
->  AI를 위해서가 아니라,  
+> "당신도 기록하세요.
+>  AI를 위해서가 아니라,
 >  당신 자신을 위해서.
->  
->  완벽하지 않아도 됩니다.  
+>
+>  완벽하지 않아도 됩니다.
 >  그냥 살아가는 대로 기록하세요.
->  
->  5년 후, 그것이 AI와 협업할 때  
+>
+>  5년 후, 그것이 AI와 협업할 때
 >  가장 강력한 컨텍스트가 될 것입니다."
 
 ---
 
 ## 🙏 철학적 기반
 
-**Memex (1945)**: Vannevar Bush - 개인 아카이브의 비전  
-**Memacs (2012)**: Karl Voit - Org-mode로 실현  
+**Memex (1945)**: Vannevar Bush - 개인 아카이브의 비전
+**Memacs (2012)**: Karl Voit - Org-mode로 실현
 **시간과정신의방 (2025)**: 존재 대 존재의 협업
 
 **참고 문서**:
-- [인간과-AI의-존재론적-관계](https://notes.junghanacs.com) (예정)
+<!-- - [인간과-AI의-존재론적-관계](https://notes.junghanacs.com) -->
 - [힣's 디지털가든](https://notes.junghanacs.com)
 
 ---
@@ -303,9 +303,9 @@ MIT License - 자유롭게 사용, 수정, 배포 가능
 
 ---
 
-**작성자**: Junghan Kim (junghanacs)  
-**Email**: junghanacs@gmail.com  
-**GitHub**: [@junghan0611](https://github.com/junghan0611)  
+**작성자**: Junghan Kim (junghanacs)
+**Email**: junghanacs@gmail.com
+**GitHub**: [@junghan0611](https://github.com/junghan0611)
 **Website**: [힣's 디지털가든](https://notes.junghanacs.com)
 
 ---
